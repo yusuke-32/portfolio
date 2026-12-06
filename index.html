@@ -3,83 +3,434 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="robots" content="noindex, nofollow" />
     <title>Portfolio</title>
-    <meta name="description" content="ページの説明" />
-    <meta name="format-detection" content="telephone=no" />
-
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/style.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Zen+Kaku+Gothic+Antique:wght@700&display=swap"
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alumni+Sans:ital,wght@0,100..900;1,100..900&family=M+PLUS+1+Code:wght@100..700&family=Noto+Sans+JP:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css"
       rel="stylesheet"
     />
-
-    <script
-      src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"
-      defer
-    ></script>
-    <script
-      src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"
-      defer
-    ></script>
-    <script src="main.js" defer></script>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <div class="main-wrapper">
-      <div class="main-content">
-        <div class="portfolio-img js-appear-zoom">
-          <img src="img/portfolio.svg" alt="" width="266" height="200" />
+    <header>
+      <h1>My Portfolio</h1>
+      <div class="rt-rect"></div>
+      <!-- /.rt-rect -->
+      <div class="lb-rect"></div>
+      <!-- /.lb-rect -->
+      <a href="#about" class="arrow-wrapper">
+        <span>scroll</span>
+        <div class="arrow">
+          <img
+            src="images/header-arrow.svg"
+            width="42"
+            height="90"
+            alt="下矢印"
+            decoding="async"
+          />
         </div>
-        <!-- /.portfolio-img -->
-        <div class="main-text">
-          <h1 class="main-title js-split">Portfolio</h1>
-          <!-- /.main-title -->
-          <div class="name">
-            <span class="circle js-appear-dot"></span
-            ><!-- /.circle --><span class="circle js-appear-dot"></span
-            ><!-- /.circle --><span class="circle js-appear-dot"></span
-            ><!-- /.circle --><span class="circle js-appear-dot"></span
-            ><!-- /.circle --><span class="circle js-appear-dot"></span
-            ><!-- /.circle --><span class="name-text js-split2"
-              >Yusuke Higashino</span
-            >
-          </div>
-          <!-- /.name -->
-        </div>
-        <!-- /.main-text -->
-      </div>
-      <!-- /.main-content -->
-    </div>
-    <!-- /.main-wrapper -->
-    <div class="menu-wrapper">
-      <nav class="menu">
-        <ul class="menu-list js-appear-zoom">
-          <li class="menu-item">
-            <a href="about.html"
-              ><span class="menu-en">About</span
-              ><span class="menu-ja">私について</span></a
-            ><!-- /.menu-item -->
-          </li>
-          <li class="menu-item">
-            <a href="skills.html"
-              ><span class="menu-en">Skills</span
-              ><span class="menu-ja">スキル</span></a
-            ><!-- /.menu-item -->
-          </li>
-          <li class="menu-item">
-            <a href="works/flyer.html"
-              ><span class="menu-en">Works</span
-              ><span class="menu-ja">作品</span></a
-            ><!-- /.menu-item -->
-          </li>
+        <!-- /.arrow -->
+      </a>
+      <!-- /.arrow-wrapper -->
+      <nav>
+        <ul>
+          <li><a href="#about">私について</a></li>
+          <li><a href="#skill">スキル</a></li>
+          <li><a href="#works">制作物</a></li>
         </ul>
-        <!-- /.menu-list -->
       </nav>
-      <!-- /.menu -->
-    </div>
-    <!-- /.menu-wrapper -->
+    </header>
+
+    <main>
+      <section class="container about" id="about">
+        <div class="title-wrapper">
+          <div class="title-ja">
+            <div class="title-shadow"><span>私について</span></div>
+            <h2><span>私について</span></h2>
+          </div>
+          <!-- /.title-ja -->
+          <div class="title-en"><span>ABOUT</span></div>
+          <!-- /.title-en -->
+        </div>
+        <!-- /.title-wrapper -->
+        <div class="catch-copy-wrapper">
+          <div class="catch-copy">
+            <span>デザイン</span>
+            <span>×</span>
+            <span>プログラミング</span>
+            <span>ができます</span>
+          </div>
+          <div class="why">
+            <span>なぜか</span>
+          </div>
+          <!-- /.why -->
+          <!-- /.catch-copy -->
+        </div>
+        <!-- /.catch-copy-wrapper -->
+        <div class="text-wrapper">
+          <p>
+            印刷会社のDTPオペレーターとして約10年間勤務し、卒業アルバムの表紙デザインやレイアウト、写真の色調補正・合成、入稿データのチェックや校正まで一貫して経験しました。実務以外でも、家族旅行のしおりや自主制作のチラシ・パンフレットなど、幅広いデザイン制作に取り組んでいます。
+          </p>
+          <p>
+            また、学生時代からWebデザインやプログラミングにも関心があり、趣味での制作に加え、前職では業務効率化の観点からAdobeアプリの自動化スクリプトも作成していました。うまくいかないこともありますが、試行錯誤を重ねて少しずつ形にしていく過程が楽しく、狙い通りに動いた瞬間に大きな喜びを感じます。
+          </p>
+        </div>
+        <!-- /.text-wrapper -->
+        <div class="img-wrapper">
+          <img
+            src="images/about-illust01.png"
+            width="1440"
+            height="766"
+            alt="プログラミング会社の3Dイラスト"
+            decoding="async"
+          />
+        </div>
+        <!-- /.img-wrapper -->
+      </section>
+      <!-- /.container about -->
+      <section class="container skill" id="skill">
+        <div class="title-wrapper">
+          <div class="title-ja">
+            <div class="title-shadow"><span>スキル</span></div>
+            <h2><span>スキル</span></h2>
+          </div>
+          <!-- /.title-ja -->
+          <div class="title-en"><span>SKILL</span></div>
+          <!-- /.title-en -->
+        </div>
+        <div class="skill-list-wrapper">
+          <div class="skill-list">
+            <dl>
+              <dt>グラフィックデザイン</dt>
+              <dd>
+                <p>
+                  実務で10年間使用しました。主に印刷用データのチェック、版下データの作成、表紙デザインの作成、画像の
+                  色調補正や切り抜き・合成、ページもののレイアウトの作成を行なっていました。また、上記のソフトの自動化のためのスクリプト作成によって、業務効率化も行なっていました。
+                </p>
+                <ul>
+                  <li>Adobe Illustrator</li>
+                  <li>Adobe Photoshop</li>
+                  <li>Adobe InDesign</li>
+                </ul>
+              </dd>
+            </dl>
+            <dl>
+              <dt>ウェブデザイン</dt>
+              <dd>
+                <p>
+                  独学で１年程学習しました。Figmaは既存サイトやアプリの模写を通して基本操作やコンポーネント、バリアントの使用について習得し、Webサイトのデザインやプロトタイプ成、簡単なバナーデザインの作成に使用しています。Photoshopは少し複雑なパーツの作成などに使用しています。
+                </p>
+                <ul>
+                  <li>Figma</li>
+                  <li>Adobe Photoshop</li>
+                </ul>
+              </dd>
+            </dl>
+          </div>
+          <div class="skill-list">
+            <dl>
+              <dt>フロントエンド</dt>
+              <dd>
+                <p>
+                  独学で２年程、職業訓練校で1ヶ月間学習しました。テキストによる学習とお手本サイトの模写を10個以上行い、基本的なマークアップやスタイリング、レスポンシブ対応について習得しています。jQueryやその他のライブラリを使用して動きのあるページを作成することができます。
+                </p>
+                <ul>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+              </dd>
+            </dl>
+            <dl>
+              <dt>バックエンド</dt>
+              <dd>
+                <p>
+                  職業訓練校で2ヶ月間学習しました。基本的なセキュリテ対策を意識し、データベースと連携した簡単なWebアプリケーションを作成することができます。データベースについてはPostgresQLの運用・管理の資格であるOSS-DB
+                  Silverを取得しています。
+                </p>
+                <ul>
+                  <li>PHP</li>
+                  <li>MySQL</li>
+                  <li>PostgresQL</li>
+                </ul>
+              </dd>
+            </dl>
+          </div>
+          <!-- /.skill-list -->
+        </div>
+        <!-- /.skill-list-wrapper -->
+      </section>
+      <!-- /.container skill -->
+      <section class="container works" id="works">
+        <div class="title-wrapper">
+          <div class="title-ja">
+            <div class="title-shadow"><span>制作物</span></div>
+            <h2><span>制作物</span></h2>
+          </div>
+          <!-- /.title-ja -->
+          <div class="title-en"><span>WORKS</span></div>
+          <!-- /.title-en -->
+        </div>
+        <!-- /.title-wrapper -->
+        <div class="works-category-wrapper">
+          <div class="works-category-title">
+            <h3>チラシ・パンフレット</h3>
+            <ul class="works-soft">
+              <!-- <li>使用ソフト：</li> -->
+              <li>Adobe Illustrator</li>
+              <li>Adobe Photoshop</li>
+            </ul>
+            <p class="works-note">※全て架空の内容です</p>
+          </div>
+          <!-- /.works-category-title -->
+          <div class="splide">
+            <div class="splide__track">
+              <ul class="splide__list">
+                <li class="splide__slide">
+                  <img
+                    src="images/works-kura.jpg"
+                    width="340"
+                    height="481"
+                    alt="チラシ『老舗酒造の蔵開き』"
+                    decoding="async"
+                  />
+                </li>
+                <li class="splide__slide">
+                  <img
+                    src="images/works-fes.jpg"
+                    width="340"
+                    height="481"
+                    alt="チラシ『夏の野外音楽フェス』"
+                    decoding="async"
+                  />
+                </li>
+                <li class="splide__slide">
+                  <img
+                    src="images/works-kids.jpg"
+                    width="340"
+                    height="481"
+                    alt="チラシ『親子で楽しむアート体験のワークショップ』"
+                    decoding="async"
+                  />
+                </li>
+                <li class="splide__slide">
+                  <img
+                    src="images/works-fuyou.jpg"
+                    width="340"
+                    height="481"
+                    alt="チラシ『不用品回収の案内』"
+                    decoding="async"
+                  />
+                </li>
+                <li class="splide__slide">
+                  <img
+                    src="images/works-shool-a01.jpg"
+                    width="340"
+                    height="481"
+                    alt="チラシ『東南高等学校 学校案内A 表面』"
+                    decoding="async"
+                  />
+                </li>
+                <li class="splide__slide">
+                  <img
+                    src="images/works-shool-a02.jpg"
+                    width="340"
+                    height="481"
+                    alt="チラシ『東南高等学校 学校案内A 裏面』"
+                    decoding="async"
+                  />
+                </li>
+                <li class="splide__slide">
+                  <img
+                    src="images/works-shool-b01.jpg"
+                    width="340"
+                    height="481"
+                    alt="チラシ『東南高等学校 学校案内B 表面』"
+                    decoding="async"
+                  />
+                </li>
+                <li class="splide__slide">
+                  <img
+                    src="images/works-shool-b02.jpg"
+                    width="340"
+                    height="481"
+                    alt="チラシ『東南高等学校 学校案内B 裏面』"
+                    decoding="async"
+                  />
+                </li>
+                <!-- <li class="splide__slide">
+                  <img
+                    src="images/works-shiori01.jpg"
+                    width="340"
+                    height="481"
+                    alt="チラシ『尾道・しまなみ海道・倉敷 「旅のしおり」 表面』"
+                    decoding="async"
+                  />
+                </li>
+                <li class="splide__slide">
+                  <img
+                    src="images/works-shiori02.jpg"
+                    width="340"
+                    height="481"
+                    alt="チラシ『尾道・しまなみ海道・倉敷 「旅のしおり」 裏面』"
+                    decoding="async"
+                  />
+                </li> -->
+              </ul>
+            </div>
+            <div class="splide-controller">
+              <ul class="splide__pagination"></ul>
+              <div class="splide__arrows">
+                <button class="splide__arrow splide__arrow--prev"></button>
+                <button class="splide__arrow splide__arrow--next"></button>
+              </div>
+            </div>
+          </div>
+          <!-- /splide -->
+        </div>
+        <!-- /.works-category-wrapper -->
+        <div class="works-category-wrapper">
+          <div class="works-category-title">
+            <h3>ウェブサイト</h3>
+            <ul class="works-soft">
+              <!-- <li>使用ソフト：</li> -->
+              <li>Figma</li>
+              <li>Adobe Photoshop</li>
+            </ul>
+            <p class="works-note">※全て架空の内容です</p>
+          </div>
+          <!-- /.works-category-title -->
+          <div class="web-site">
+            <div class="web-site-inner">
+              <ul>
+                <li>
+                  <button type="button" class="site-btn cafe active">
+                    Café Lumen
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="site-btn clinic">
+                    そよぎメンタルクリニック
+                  </button>
+                </li>
+                <li>
+                  <button type="button" class="site-btn journey">
+                    Journey Note
+                  </button>
+                </li>
+              </ul>
+              <div class="device-btn-wrapper">
+                <button
+                  type="button"
+                  aria-label="デバイスをデスクトップに切り替え"
+                  class="device-btn desktop active"
+                >
+                  <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                    <path
+                      d="M39.3755 13.3252C39.3755 11.3647 37.7861 9.7756 35.8257 9.77539H10.1753C8.21468 9.77539 6.62549 11.3646 6.62549 13.3252V30.4248C6.62549 32.3854 8.21468 33.9756 10.1753 33.9756H35.8257C37.7861 33.9754 39.3755 32.3853 39.3755 30.4248V13.3252ZM41.7749 30.4248C41.7749 33.7108 39.1116 36.3748 35.8257 36.375H10.1753C6.8892 36.375 4.2251 33.7109 4.2251 30.4248V13.3252C4.2251 10.0391 6.8892 7.375 10.1753 7.375H35.8257C39.1116 7.37521 41.7749 10.0392 41.7749 13.3252V30.4248Z"
+                      fill="#FEFBFB"
+                    />
+                    <path
+                      d="M26.8003 33.9756L26.9058 33.9795C27.426 34.0251 27.863 34.4052 27.9741 34.9238L29.3989 41.5742C29.4747 41.9285 29.3865 42.2983 29.1587 42.5801C28.9309 42.8619 28.5875 43.0254 28.2251 43.0254H17.7749C17.4128 43.0253 17.07 42.8616 16.8423 42.5801C16.6145 42.2983 16.5262 41.9285 16.6021 41.5742L18.0269 34.9238C18.1455 34.3706 18.6349 33.9756 19.2007 33.9756H26.8003ZM19.2603 40.625H26.7407L25.8296 36.375H20.1704L19.2603 40.625ZM40.5757 27.3252C41.2382 27.3254 41.7749 27.8628 41.7749 28.5254C41.7749 29.188 41.2382 29.7254 40.5757 29.7256H5.42529C4.76255 29.7256 4.2251 29.1881 4.2251 28.5254C4.2251 27.8626 4.76255 27.3252 5.42529 27.3252H40.5757Z"
+                      fill="#FEFBFB"
+                    />
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  aria-label="デバイスをモバイルに切り替え"
+                  class="device-btn mobile"
+                >
+                  <svg width="23" height="36" viewBox="0 0 23 36" fill="none">
+                    <path
+                      d="M22.7812 15.3066L22.7711 15.7166L22.7812 16.1503L22.7711 16.5604L22.7812 16.9941L22.7711 17.4075L22.7812 17.8378L22.5079 29.8241C22.4762 31.199 21.946 32.5155 21.0159 33.5284C20.0858 34.5414 18.8193 35.1818 17.4521 35.3305C13.4229 35.7663 9.35837 35.7663 5.32912 35.3305C3.96198 35.1818 2.69543 34.5414 1.76535 33.5284C0.835258 32.5155 0.305022 31.199 0.273375 29.8241L0 17.8378L0.0101251 17.4041L0 16.9941L0.0101251 16.5621L0 16.1503L0.0101251 15.7183L0 15.3066L0.27675 5.0162C0.280125 4.8722 0.29025 4.73045 0.307125 4.59095L0.312187 4.53189L0.31725 4.48295C0.387419 3.75962 0.632162 3.06414 1.03045 2.45628C1.42874 1.84841 1.96866 1.34634 2.60381 0.993203C2.69044 0.942578 2.77819 0.894203 2.86706 0.848078C3.43291 0.550903 4.0515 0.367449 4.68787 0.308078C9.14693 -0.102693 13.6343 -0.102693 18.0934 0.308078C18.8297 0.375781 19.541 0.609444 20.1741 0.991516C20.2641 1.04327 20.3524 1.09783 20.439 1.1552C21.0036 1.52109 21.4787 2.00922 21.8292 2.58347C22.1797 3.15773 22.3967 3.80343 22.464 4.47283L22.4758 4.5977C22.4927 4.73608 22.5023 4.87558 22.5045 5.0162L22.7812 15.3066ZM19.953 4.87783L20.2179 16.4676L20.0036 24.4495C19.9804 25.3165 19.64 26.1449 19.047 26.7778C18.4539 27.4107 17.6493 27.8041 16.7856 27.8835C13.1965 28.2127 9.58478 28.2127 5.99569 27.8835C5.13198 27.8041 4.32738 27.4107 3.73429 26.7778C3.14121 26.1449 2.80083 25.3165 2.77762 24.4495L2.56331 16.4676L2.82825 4.87952C2.82825 4.85364 2.82938 4.82889 2.83162 4.80527C2.93287 4.1252 3.32438 3.53964 3.88294 3.18527C4.10008 3.07361 4.33562 3.00215 4.57819 2.97433C9.10575 2.48495 13.6738 2.48495 18.2031 2.97433C18.4539 3.00245 18.6857 3.0722 18.8983 3.18358C19.4552 3.53964 19.8501 4.12689 19.9513 4.80527L19.953 4.87783ZM11.3906 34.2066C12.062 34.2066 12.7058 33.9399 13.1805 33.4652C13.6552 32.9905 13.9219 32.3467 13.9219 31.6753C13.9219 31.004 13.6552 30.3602 13.1805 29.8855C12.7058 29.4108 12.062 29.1441 11.3906 29.1441C10.7193 29.1441 10.0755 29.4108 9.60076 29.8855C9.12606 30.3602 8.85938 31.004 8.85938 31.6753C8.85938 32.3467 9.12606 32.9905 9.60076 33.4652C10.0755 33.9399 10.7193 34.2066 11.3906 34.2066Z"
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      fill="white"
+                    />
+                  </svg>
+                </button>
+              </div>
+              <!-- /.device-btn-wrapper -->
+            </div>
+            <!-- /.web-site-inner -->
+            <div class="web-site-view">
+              <div class="web-site-img active">
+                <img
+                  src="images/web-cafe.jpg"
+                  width="800"
+                  height="2483"
+                  alt="カフェのサイト"
+                  decoding="async"
+                  class="desktop-view active"
+                />
+                <img
+                  src="images/web-cafe-sp.jpg"
+                  width="300"
+                  height="5120"
+                  alt="カフェのサイト（スマホ版）"
+                  decoding="async"
+                  class="mobile-view"
+                />
+              </div>
+              <!-- /.web-site-img -->
+              <div class="web-site-img">
+                <img
+                  src="images/web-clinic.jpg"
+                  width="800"
+                  height="1654"
+                  alt="クリニックのサイト"
+                  decoding="async"
+                  class="desktop-view active"
+                />
+                <img
+                  src="images/web-clinic-sp.jpg"
+                  width="300"
+                  height="3913"
+                  alt="クリニックのサイト（スマホ版）"
+                  decoding="async"
+                  class="mobile-view"
+                />
+              </div>
+              <!-- /.web-site-img -->
+              <div class="web-site-img">
+                <img
+                  src="images/web-journey.jpg"
+                  width="800"
+                  height="1928"
+                  alt="Journey Noteのサイト"
+                  decoding="async"
+                  class="desktop-view active"
+                />
+                <img
+                  src="images/web-journey-sp.jpg"
+                  width="300"
+                  height="3990"
+                  alt="Journey Noteのサイト（スマホ版）"
+                  decoding="async"
+                  class="mobile-view"
+                />
+              </div>
+              <!-- /.web-site-img -->
+            </div>
+            <!-- /.web-site-view -->
+          </div>
+          <!-- /.web-site -->
+        </div>
+        <!-- /.works-category-wrapper -->
+      </section>
+      <!-- /.container works -->
+    </main>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"
+      defer
+    ></script>
+    <script src="js/main.js" defer></script>
   </body>
 </html>
